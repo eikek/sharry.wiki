@@ -1,3 +1,3 @@
 Welcome to the sharry wiki!
 
-- [Translation] Help
+- [Translation](Translation) Help
