@@ -128,7 +128,7 @@ de =
     { lang = German
     , iso2 = "de"
     , label = "Deutsch"
-    , flagIcon = "de flag"
+    , flagIcon = "flag-icon flag-icon-de"
     , app = Messages.App.gb
     , login = Messages.LoginPage.gb
     , register = Messages.RegisterPage.gb
@@ -146,8 +146,8 @@ de =
 Change `lang`, `iso2`, `label` and `flagIcon` appropriately. The
 `label` should contain the native language name (not in English), as
 this is now the label that is shown to users. For the flag icon, just
-change the iso2 code or see the [Semantic-UI
-page](https://semantic-ui.com/elements/flag.html).
+change the iso2 code or see the [flag-icon-css
+page](https://github.com/lipis/flag-icon-css).
 
 Then the error around line 92 can be fixed:
 
@@ -214,7 +214,7 @@ de =
     { lang = German
     , iso2 = "de"
     , label = "Deutsch"
-    , flagIcon = "de flag"
+    , flagIcon = "flag-icon flag-icon-de"
     , app = Messages.App.de
     , login = Messages.LoginPage.gb
     , register = Messages.RegisterPage.gb
