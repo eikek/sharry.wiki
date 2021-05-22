@@ -51,6 +51,18 @@ This compiles everything and starts up the server. If the terminal
 gets a bit quiter from all the output run the last command:
 `~compile`. The `~` tells sbt to recompile if a source file changes.
 
+Alternatively to using the `~compile` task, you can use the bash script
+`project/dev-build-ui.sh`. Run the `reStart` as described above and then 
+open a new terminal and run this script:
+
+```
+./project/dev-ui-build.sh watch
+```
+
+This compiles the elm sources only if they have changed which is very fast 
+and when doing translation in the ui this is enough. The `~compile` task is 
+a bit slower since it also compiles the css file. 
+
 Now you can point your browser to http://localhost:9090 and see the
 app. You can modify the Elm sources and see the changes immediately
 after refreshing the browser.
