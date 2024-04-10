@@ -5,8 +5,7 @@ how the webui can be translated.
 
 ## How to translate
 
-It requires to code a little in Elm. But Elm is a very friendly and
-easy to learn language and it's not that much….
+It requires to code a little in Elm. But it's not that much….
 
 This guide is meant to non-programmers who are open to modifying
 source code anyways.
@@ -44,11 +43,16 @@ starting up you are in the "sbt shell". Start the webapp by typing
 [info] Loading settings for project root from build.sbt,version.sbt ...
 [info] Set current project to sharry-root (in build file:/tmp/sharry/)
 [info] sbt server started at local:///home/eike/.sbt/1.0/server/c65a96364d30f89e49b4/sock
-sbt:sharry-root> reStart
+sbt:sharry-root> make
 ```
 
-This compiles everything and starts up the server. If the terminal
-gets a bit quiter from all the output run the last command:
+This compiles everything. This step is required once at start to generate missing files and compile source code
+
+To start the development server, run
+```
+sbt:sharry-root> reStart
+```
+If the terminal gets a bit quiter from all the output run the last command:
 `~compile`. The `~` tells sbt to recompile if a source file changes.
 
 Alternatively to using the `~compile` task, you can use the bash script
@@ -64,8 +68,8 @@ and when doing translation in the ui this is enough. The `~compile` task is
 a bit slower since it also compiles the css file. 
 
 Now you can point your browser to http://localhost:9090 and see the
-app. You can modify the Elm sources and see the changes immediately
-after refreshing the browser.
+app. You can modify the Elm sources and see the changes after refreshing the 
+browser.
 
 
 ### Find the sources
