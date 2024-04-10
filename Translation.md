@@ -24,8 +24,8 @@ git clone https://github.com/eikek/sharry.git
 ```
 
 Go into the new directory and run `sbt`. After sbt has finished
-starting up you are in the "sbt shell". Start the webapp by typing
-`reStart` (case sensitive).
+starting up you are in the "sbt shell". Start the webapp by typing first
+`make` and then `reStart` (case sensitive).
 
 ```sbt
 /tmp> cd sharry
