@@ -17,6 +17,8 @@ You need to install [git](https://git-scm.org),
 [sbt](https://scala-sbt.org) and [Elm](https://elm-lang.org) in order
 to compile the sources. This is necessary to see the translated ui.
 
+If you have [nix](https://nixos.org/download/#download-nix) installed, run `nix develop` in the source root, which drops into an environment with all required tools available.
+
 Clone the repository using `git`. Open a terminal and run:
 
 ```
